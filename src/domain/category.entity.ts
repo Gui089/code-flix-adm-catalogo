@@ -2,7 +2,7 @@ export type CategoryConstructorProps = {
   category_id?: string;
   name: string;
   description?: string;
-  is_active: boolean;
+  is_active?: boolean;
   created_at?: Date;
 };
 
